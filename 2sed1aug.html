@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<h1>Welcome to the page!</h1>
+<a href="#menu">Menu</a>
+<a href="#form1">Form</a>
+<a href="#snacks">Snacks</a>
+<a href="#address">Address</a>
+<a href="#contact">Contact</a>
+<menu id="menu">
+    <h2>Menu</h2>
+    <h5>tea</h5>
+    <h5>coffee</h5>
+    <h5>water</h5>
+    <h5>juice</h5>
+    <h5>milk</h5>
+</menu>
+<br><br>
+<form id="form1">
+    <h2>to buy from website fill this info</h2>
+<label for="name">Name:</label>
+<input type="text" id="name" name="name">
+<br>
+<label for="email">email:</label>
+<input type="text" id="email" email="email">
+<br>
+<label for="phone num">phone num:</label>
+<input type="number" id="num" num="num">
+<br>
+<label for="date">date:</label>
+<input type="date" id="name" date="date">
+<br>
+<button type="submit">Submit</button>
+<button type="reset">Reset</button>
+</form>
+
+
+  <h2>Some snacks</h2>
+
+  <table border="1" id="snacks">
+    <tr>
+      <th rowspan="3">Vanilla</th>
+      <td>Vanilla Crunch Treats</td>
+    </tr>
+    <tr>
+      <td>Vanilla Cookies</td>
+    </tr>
+    <tr>
+      <td>Almond Crunch Cookies</td>
+    </tr>
+    
+    <tr>
+      <th rowspan="2">Nuts</th>
+      <td>Pecan Delights</td>
+    </tr>
+    <tr>
+      <td>Choco Nut Bits</td>
+    </tr>
+
+    <tr>
+      <th rowspan="2">Chocolate</th>
+      <td>Chocolate Cookies</td>
+    </tr>
+    <tr>
+      <td>Choco Nut Bits</td>
+    </tr>
+
+    <tr>
+      <th rowspan="2">Look</th>
+      <td>Best seller</td>
+    </tr>
+    <tr>
+      <td>New addition</td>
+    </tr>
+  </table>
+
+<address id="address">
+    <ol type="{% cycle  %}">
+        <h3>visit us</h3>
+        <li>alex</li>
+        <li>roma</li>  
+        <li>paris</li>
+    </ol>
+</address>
+
+<div id="contact">
+    <h2>contact us</h2>
+<p>whatsapp num :01500000000
+<br>telephone num : 01500000000
+</p>
+<h4>Feedback</h4>
+<label for="message">Message:</label>
+<textarea id="message" name="message" rows="4" cols="50"></textarea>
+<br>
+<label for="rating">Rating:</label>
+<select id="rating" name="rating">
+    <option value="1">*</option>
+    <option value="2">**</option>
+    <option value="3">***</option>
+    <option value="4">****</option>
+    <option value="5">*****</option>
+</div>
+
+
+
+
+</body>
+</html>
